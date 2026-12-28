@@ -25,7 +25,7 @@ chacha20poly1305 = { version = "0.11", features = ["zeroize"] }
 # exactly: X-Wing and its HPKE binding are IETF drafts, and golden-stanza
 # tests fix the wire bytes. No `getrandom` feature: randomness comes from
 # `crypto::fill_os_entropy`, so an RNG failure is an error, not a panic.
-hpke = { version = "=0.15.1", default-features = false, features = ["alloc", "x25519", "mlkem", "chacha", "hkdfsha2"] }
+hpke = { version = "=0.15.3", default-features = false, features = ["alloc", "x25519", "mlkem", "chacha", "hkdfsha2"] }
 blake3 = "1.8"
 hkdf = "0.13"
 sha2 = "0.11"
@@ -37,7 +37,7 @@ subtle = "2.6"
 # Pinned exactly: each bump re-runs the RFC-0041 verification plan.
 # default-features off: no getrandom (OS entropy stays in
 # crypto::fill_os_entropy, RFC-0037) and no pkcs8 (unused).
-ml-dsa = { version = "=0.1.2", default-features = false, features = ["alloc", "rand_core", "zeroize"] }
+ml-dsa = { version = "=0.1.3", default-features = false, features = ["alloc", "rand_core", "zeroize"] }
 
 # Error handling
 thiserror = "2.0"
